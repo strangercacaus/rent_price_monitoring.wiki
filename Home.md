@@ -1,0 +1,1 @@
+Welcome to the florianopolis_rent_pricing_monitoring wiki!
